@@ -1,26 +1,76 @@
+/* Styling the body */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(40, 40, 40);
+    margin: 0;
+    padding: 0px;
+}
+
+
+/* Styling the headings */
 h1 {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 50px;
-    color:black;
+    color:white;
+    border-bottom: 2px solid #e30320;
 }
 
+/* Styling the paragraphs */
 p {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 20px;
-    color: rgb(52, 52, 52);
+    color: white;
 }
 
-#redparagraph {
+/* Styling the links */
+a {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: none;
     color: #e30320;
 }
 
+/* Making images responsive */
 img {
     width: 100%;
     height: auto;
 }
 
+/* Styling the horizontal rules */
 hr {
     color: #e30320;
+}
+
+/* Styling the navigation bar */
+nav {
+    background-color: #353535;
+    padding: 10px;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+nav ul li {
+    margin: 0 15px;
+    display: inline;
+}
+
+/* Styling the sections */
+.section {
+    padding: 20px;
+    margin: 20px;
+    background-color: #353535;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
 }
