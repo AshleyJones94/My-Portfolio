@@ -1,29 +1,6 @@
-/* Styling the body */
+/* Reset */
 * {
     box-sizing: border-box;
-}
-
-body {
-    font-family: "montserrat", sans-serif;
-    background-color: rgb(40, 40, 40);
-    margin: 0;
-    padding: 0px;
-}
-
-
-/* Styling the headings */
-h1 {
-    font-family: "montserrat", sans-serif;
-    font-size: 50px;
-    color:white;
-    border-bottom: 2px solid #e30320;
-}
-
-/* Styling the paragraphs */
-p {
-    font-family: "montserrat", sans-serif;
-    font-size: 18px;
-    color: white;
 }
 
 /* Styling the links */
@@ -38,11 +15,6 @@ a {
 img {
     width: 100%;
     height: auto;
-}
-
-/* Styling the horizontal rules */
-hr {
-    color: #e30320;
 }
 
 /* Styling the navigation bar */
@@ -81,11 +53,46 @@ nav a:hover {
     border-bottom: 1px solid #e30320;
 }
 
-/* Styling the sections */
-.c-section {
-    padding: 20px;
-    margin: 20px;
-    background-color: #353535;
-    border-radius: 5px;
-    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+/* Styling the body */
+body {
+    background-color: rgb(40, 40, 40);
+    font-family: "montserrat", sans-serif;
+    margin: 0;
+    padding: 0px;
 }
+/* Styling the headings */
+h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+}
+h2 {
+    font-size: 1.4rem;
+    color: #ffffff;
+}
+
+/* Styling the sections */
+.c-sec {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 10px;
+    padding: 20px;
+    margin: 80px auto;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.c-sec h1 {
+    font-family: "montserrat", sans-serif;
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 5px;
+    border-bottom: 2px solid #e30320;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+.c-sec p {
+    font-family: "montserrat", sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
