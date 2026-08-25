@@ -1,98 +1,22 @@
-/* Reset */
-* {
-    box-sizing: border-box;
+h1 {
+    font-size: 80px;
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
 }
 
-/* Styling the links */
-a {
-    font-family: "montserrat", sans-serif;
-    font-size: 20px;
-    color: white;
-    text-decoration: none;
+#orangeparagraph {
+    font-size: 30px;
+    color: #a53352;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-/* Making images responsive */
-img {
-    width: 100%;
-    height: auto;
-}
-
-/* Styling the navigation bar */
 nav {
     position: fixed;
-    top: 0;
-    left: 0;
+    top:0;
+    left:0;
     width: 100%;
     padding: 10px 0px;
     z-index: 1000;
-    background-color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(50, 50, 60, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
 }
-nav ul {
-    list-style-type: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-nav ul li {
-    margin: 0;
-}
-nav a {
-    font-family: "montserrat", sans-serif;
-    font-size: 16px;
-    color: #ffffff;
-    text-decoration: none;
-    transition: color 0.3s, border-bottom 0.3s;
-    padding-bottom: 5px;
-    position: relative;
-}
-nav a:hover {
-    color: #e30320;
-    border-bottom: 1px solid #e30320;
-}
-
-/* Styling the body */
-body {
-    background-color: rgb(40, 40, 40);
-    font-family: "montserrat", sans-serif;
-    margin: 0;
-    padding: 0px;
-}
-/* Styling the headings */
-h1 {
-    font-size: 2.5rem;
-    color: #ffffff;
-}
-h2 {
-    font-size: 1.4rem;
-    color: #ffffff;
-}
-
-/* Styling the sections */
-.c-sec {
-    background-color: rgba(255, 255, 255, 0.2);
-    border: 10px;
-    padding: 20px;
-    margin: 80px auto;
-    max-width: 800px;
-    border-radius: 8px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
-.c-sec h1 {
-    font-family: "montserrat", sans-serif;
-    font-size: 24px;
-    color: #ffffff;
-    margin-bottom: 5px;
-    border-bottom: 2px solid #e30320;
-    padding-bottom: 5px;
-    display: inline-block;
-}
-.c-sec p {
-    font-family: "montserrat", sans-serif;
-    font-size: 16px;
-    color: #ffffff;
-    line-height: 1.4;
-}
-
