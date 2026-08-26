@@ -15,8 +15,37 @@ nav {
     top:0;
     left:0;
     width: 100%;
-    padding: 10px 0px;
     z-index: 1000;
     background-color: rgba(50, 50, 60, 0.95);
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.52);
+}
+
+nav ul {
+    list-style: none;
+    padding: 10px 0px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    color: #e6e6e6;
+    text-decoration: none;
+    transition: color 0.3s;
+    border-bottom: 0.3s;
+    padding-bottom: 1px;
+    position: relative;
+    padding: 10px 10px;
+}
+
+nav a:hover {
+    color: #15a2b5;
+    border-bottom: 2px solid #a533518c;
 }
