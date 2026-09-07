@@ -3,56 +3,118 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
-    font-family: "montserrat" sans-serif;
     line-height: 1.6;
     background-color: #a3a3a3;
 }
+p {
+    font-family: sans-serif;
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
 
-/* Mavigation Styling */
+/* Navigation Styling */
+.logo-container {
+    position: relative;
+    align-items: center;
+    border: 1px solid red;
+}
+.logo {
+    width: 10vh;
+    height: 10vh;
+    margin-top: 7px;
+    border: 1px solid red;
+}
 .nav-container {
-    background-color: #333;
+    display: flex;
+    background-color: #171717;
     padding: 1rem 0;
     position: sticky;
     top:0;
+    padding: 0 10px;
 }
-
+.main-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid red;
+}
 .main-nav ul {
     list-style: none;
     display: flex;
     justify-content: center;
     gap: 2rem;
 }
-
 .main-nav a {
+    font-family: sans-serif;
     color: white;
     text-decoration: none;
     padding: 0.5rem 1rem;
     transition: color 0.3s ease;
 }
-
 .main-nav a:hover {
-    color: #ffd700
+    color: #E30320;
+    border-bottom: 2px solid #E30320;
 }
 
-/* Header Styling */
+/* Header & Text Styling */
 .header {
-    text-align: center;
-    padding: 3rem 1rem;
-    background-color: #fff;
     margin-bottom: 2rem;
 }
-
-.header h1 {
-    color: #333;
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    padding: 2rem;
+    padding-top: 60px;
+    background-image: url("/Files/Banner.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.container h1 {
+    font-family: sans-serif;
+    color: white;
     font-size: 2.5rem;
     margin-bottom: 1rem;
 }
-
 .subtitle {
-    color: #333;
+    color: white;
     font-size: 1.2rem;
+}
+.highlight {
+    background-color: ffd700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+em {
+    color: white;
+    font-style: italic;
+}
+.email {
+    color: #0066cc;
+    font-weight: bold;
+}
+.cta-button {
+    background-color: #E30320;
+    color: white;
+    width: 10%;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+.cta-button:hover {
+    background-color: white;
+    color: #E30320;
 }
 
 /* Main Content Styling */
@@ -61,7 +123,6 @@ body {
     margin: 0 auto;
     padding: 0 1rem;
 }
-
 .about-section, .services-section, .contact-section {
     background-color: white;
     padding: 2rem;
@@ -69,35 +130,19 @@ body {
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0, 1);
 }
-
 h2 {
+    font-family: sans-serif;
     color: #333;
     margin-bottom: 1rem;
     font-size: 1.8rem;
 }
 
-/* Text Formatting */
-.highlight {
-    background-color: ffd700;
-    padding: 0.2rem 0.5rem;
-    border-radius: 4px;
-}
-
-em {
-    color: #666;
-    font-style: italic;
-}
-
-.email {
-    color: #0066cc;
-    font-weight: bold;
-}
 /* Footer Styleing */
 .footer {
     max-width: 100%;
     text-align: center;
     padding: 2rem;
-    margin; 0 auto;
+    margin: 0 auto;
     background-color: #333;
     color: white;
 }
