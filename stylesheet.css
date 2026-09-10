@@ -154,6 +154,7 @@ button::after, button::after {
 }
 .about-section, .services-section, .contact-section {
     background-color: white;
+    width: 100%;
     padding: 2rem;
     margin-bottom: 2rem;
     border-radius: 8px;
