@@ -4,6 +4,7 @@
     box-sizing: border-box;
 }
 body {
+    font-family: sans-serif;
     line-height: 1.6;
     background-color: #000000;
 }
@@ -160,10 +161,12 @@ button::after, button::after {
 }
 
 /* Footer Styleing */
-.foot {
+.footer {
+    text-align: center;
+    padding: 2rem;
     background-color: #000000;
-    padding: 40px 0;
     color: #ffffff;
+    margin-top: 2rem;
 }
 .footer-content {
     text-align: center;
