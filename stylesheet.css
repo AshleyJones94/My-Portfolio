@@ -161,6 +161,39 @@ button::after, button::after {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0, 1);
 }
 
+/* Gallery Styling */
+#main-gallery-container {
+    margin-top: 50px;
+}
+#gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 75vw;
+    margin: 20px auto;
+}
+figure {
+    margin: 10px;
+    padding: 0px;
+    position: relative;
+}
+figure img {
+    width: 100%;
+}
+#gallery img {
+    padding: 0px;
+    box-shadow: 0px 0px 5px #ccc;
+    z-index: -1;
+    position: relative;
+    width: 100;
+    box-sizing: border-box;
+}
+@media screen and (max-width: 600px) {
+    #gallery {
+        grid-template-columns: 1fr;
+        width: 90vw;
+    }
+}
+
 /* Footer Styleing */
 .footer {
     text-align: center;
