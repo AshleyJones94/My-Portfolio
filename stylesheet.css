@@ -188,7 +188,7 @@
         box-sizing: border-box;
         z-index: 1;
         align-items: center;
-        background-color: #ffffff;
+        background-color: #000000;
         box-shadow: 0px 4px 6px #0000001a;
     }
     .nav-menu {
@@ -216,14 +216,14 @@
         font-family: "Montserrat", sans-serif;
         font-size: 1rem;
         font-weight: 600;
-        color: #000000;
+        color: #FFFFFF;
         list-style: none;
         display: flex;
         gap: 2rem;
         box-sizing: border-box;
     }
     .nav-ul a {
-        color: #000000;
+        color: #FFFFFF;
         text-decoration: none;
         transition: color 0.2s ease;
     }
