@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/stylesheet.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/049806f492.js" crossorigin="anonymous"></script>
+
+        <title>FTS Website - Apply Now</title>
+    </head>
+    <body>
+
+    <!-- NAVIGATION SECTION -->
+        <header class="nav-section">    
+            <div class="nav-container">
+                <div class="nav-menu">
+                    <div class="logo-container"><img src="/Files/Logo-small.png" alt="Logo" class="logo-s"></div>
+                    <ul class="nav-ul">
+                        <li><a href="/home.html">HOME</a></li>
+                        <li><a href="/about.html">ABOUT</a></li>
+                        <li><a href="/services.html">SERVICES</a></li>
+                        <li><a href="/transformations.html">TRANSFORMATIONS</a></li>
+                        <li><a href="/applynow.html">APPLY NOW</a></li>
+                    </ul>
+                    <div class="button-container"><button type="button" class="btn-red"><a href="/applynow.html" target="_self">APPLY NOW</a></button></div>
+                </div>
+            </div>
+        </header>
+
+    <!-- APPLY NOW SECTION -->
+        <section class="apply-now-section">
+            <div class="apply-now-container">
+                <h2 class="text-color-3">Apply Now</h2><br>
+                <p class="text-color-3">For more details and pricing information</p><br>
+
+                <form action="form-handler.php" method="post">
+
+                    <h3 class="text-color-3">Your Details</h3>
+                    <div class="input-container-grid">
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="firstname" name="firstname">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" id="lastname" name="lastname">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                        <label for="number">Contact number</label>
+                        <input type="number" id="number" name="number">
+                    </div>
+
+                    <h3 class="text-color-3">Gender</h3>
+                    <div class="input-container-grid">
+                        <div class="options">
+                            <input class="btn-lightoutline" type="button" id="gender1" name="gender1" value="Male">
+                            <input class="btn-lightoutline" type="button" id="gender2" name="gender2" value="Female">
+                            <input class="btn-lightoutline" type="button" id="gender3" name="gender3" value="Prefer not to say">
+                        </div>
+                    </div>
+
+                    <h3 class="text-color-3">What is your main goal?</h3><br>
+                    <p class="text-color-3">Select the most relavent that applies</p>
+                    <div class="input-container-grid">
+                        <div class="options">
+                            <input class="btn-lightoutline" type="button" name="goal1" id="goal1" value="Lose fat">
+                            <input class="btn-lightoutline" type="button" name="goal2" id="goal2" value="Build muscle">
+                            <input class="btn-lightoutline" type="button" name="goal3" id="goal3" value="Improve my health">
+                            <input class="btn-lightoutline" type="button" name="goal4" id="goal4" value="Strength & performance">
+                            <input class="btn-lightoutline" type="button" name="goal5" id="goal5" value="Longevity & wellbeing">
+                            <input class="btn-lightoutline" type="button" name="goal6" id="goal6" value="Wedding/event">
+                            <input class="btn-lightoutline" type="button" name="goal7" id="goal7" value="Not sure">
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-color-3">How did you hear about us?</h3>
+                    <div class="input-container-grid">
+                        <div class="options">
+                            <select class="btn-lightoutline" id="source">
+                                    <option>Google</option>
+                                    <option>Facebook</option>
+                                    <option>Instagram</option>
+                                    <option>Friend</option>
+                                    <option>Returning client</option>
+                                    <option>In-person</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <h3 class="text-color-3">Marketing Preferences</h3>
+                    <div class="input-container-block">
+                        <p class="text-color-3">Would you like to receive expert advice, content, news and insights, client stories, and exclusive promotions?</p>
+                        <p class="text-color-3">You can opt out at any time.</p>
+                        <div class="options">
+                            <label><input class="btn-lightoutline" type="button" name="goals" value="Yes"></label>
+                            <label><input class="btn-lightoutline" type="button" name="goals" value="No"></label>
+                        </div>
+                    </div>
+                    
+                    <div class="input-container-block">
+                        <p class="text-color-3">By clicking 'Submit', you have read and understood our privacy policy and terms and conditions.</p>
+                    </div>
+                    <div class="">
+                        <input type="button" value="Submit" class="btn-red">
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- FIND US SECTION -->
+
+        <section class="find-us-section">
+            <div class="find-us-container">
+                <h2 class="text-color-3">Find Us</h2>
+                <iframe
+                    width="100%"
+                    height="600"
+                    frameborder="0"
+                    scrolling="yes"
+                    marginheight="0"
+                    marginwidth="0"
+                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2120.170151168358!2d-1.1529709755473327!3d53.135378650993665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2suk!4v1790596750020!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+            </div>
+        </section>
+        
+    <!-- FOOTER SECTION -->
+        <footer class="footer-section">
+                <div class="footer-container-grid">
+
+                    <div class="footer-column">
+                        <h3>PAGES</h3>
+                        <ul>
+                            <li><a href="/home.html">Home</a></li>
+                            <li><a href="/about.html">About</a></li>
+                            <li><a href="/services.html">Services</a></li>
+                            <li><a href="/transformations.html">Transformations</a></li>
+                            <li><a href="/applynow.html">Apply Now</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>POLICIES</h3>
+                        <ul>
+                            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>LEGAL</h3>
+                        <ul>
+                            <li><a href=""></a></li>
+                            <li><a href=""></a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>SUBSCRIBE</h3>
+                        <div>
+                            <p>Monthly digest of what's new and exciting from us.</p><br>
+                        </div>
+                        <div>
+                            <input type="text" id="email" name="email" placeholder="Email address">
+                            <input type="button" value="Submit" class="btn-red">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-container-block">
+                    <div>
+                        <p>&copy; 2026 FTS. All Rights Reserved.</p>
+                    </div>
+                    <div>
+                        <i class="fa-brands fa-square-facebook" href="www.facebook.com"></i>
+                        <i class="fa-brands fa-square-instagram" href="www.instagram.com"></i>
+                        <i class="fa-brands fa-linkedin" href="www.linkedin.com"></i>
+                    </div>
+                </div>
+            </footer>
+
+    </body>
+</html>
