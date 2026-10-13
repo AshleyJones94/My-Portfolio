@@ -16,7 +16,7 @@
         color: #ffffff;
     }
     .text-color-2 {
-        color: #f0f0f0;
+        color: #2679ff;
     }
     .text-color-3 {
         color: #323232;
@@ -39,7 +39,7 @@
         margin-bottom: 1rem;
         padding-bottom: 1rem;
         display: inline-block;
-        border-bottom: 4px solid #e30320;
+        border-bottom: 4px solid #2679ff;
     }
     h3 {
         font-family: "Montserrat", sans-serif;
@@ -53,7 +53,7 @@
     p {
         font-family: "Montserrat", sans-serif;
         font-size: 1rem;
-        font-weight: 300;
+        font-weight: 400;
         line-height: 1.5;
         margin-bottom: 1rem;
         display: inline-block;
@@ -70,37 +70,38 @@
 
 /*|| BUTTONS ||*/
 
-    .btn-red {
+    .btn-1 {
         display: inline-block;
         position: relative;
         margin: 0 0;
         padding: .5rem 2rem;
         border: none;
-        border-radius: 20px;
+        border-radius: 5px;
         transform: 0.2s;
         transition: background-color 0.3s ease;
-        background-color: #e30320;
+        background-color: #2679ff;
         border: 1px solid transparent;
         font-family: "Montserrat", sans-serif;
         font-size: 1rem;
         font-weight: 600;
         color: #ffffff;
     }
-    .btn-red a {
+    .btn-1 a {
         text-decoration: none;
         color: #ffffff;
     }
-    .btn-red:hover {
+    .btn-1:hover {
         cursor: pointer;
-        background-color: #880012;
+        color: #a8a8a8;
+        background-color: #001352;
     }
-    .btn-outline {
+    .btn-2 {
         display: inline-block;
         position: relative;
         margin: 0 0;
         padding: .5rem 2rem;
         border: none;
-        border-radius: 20px;
+        border-radius: 5px;
         transform: 0.2s;
         transition: background-color 0.3s ease;
         background-color: #ffffff;
@@ -110,22 +111,22 @@
         font-weight: 600;
         color: #000000;
     }
-    .btn-outline a {
+    .btn-2 a {
         text-decoration: none;
         color: #ffffff;
     }
-    .btn-outline:hover {
+    .btn-2:hover {
         cursor: pointer;
         background-color: #8b8b8b;
         color: #ffffff;
     }
-    .btn-trans {
+    .btn-3 {
         display: inline-block;
         position: relative;
         margin: 0 0;
         padding: .5rem 2rem;
         border: none;
-        border-radius: 20px;
+        border-radius: 5px;
         transform: 0.2s;
         transition: background-color 0.3s ease;
         background-color: transparent;
@@ -135,38 +136,38 @@
         font-weight: 600;
         color: #ffffff;
     }
-    .btn-trans a {
+    .btn-3 a {
         text-decoration: none;
         color: #ffffff;
     }
-    .btn-trans:hover {
+    .btn-3:hover {
         cursor: pointer;
-        background-color: #8b8b8b;
+        background-color: #2679ff;
         color: #ffffff;
     }
-    .btn-lightoutline {
+    .btn-4 {
         display: inline-block;
         position: relative;
         margin: 0 0;
         padding: .5rem 2rem;
         border: none;
-        border-radius: 20px;
+        border-radius: 5px;
         transform: 0.2s;
         transition: background-color 0.3s ease;
         background-color: #ffffff;
         border: 1px solid #dfdfdf;
         font-family: "Montserrat", sans-serif;
-        font-size: 0.9rem;
-        font-weight: 300;
+        font-size: 1rem;
+        font-weight: 600;
         color: #000000;
     }
-    .btn-lightoutline a {
+    .btn-4 a {
         text-decoration: none;
         color: #ffffff;
     }
-    .btn-lightoutline:hover {
+    .btn-4:hover {
         cursor: pointer;
-        background-color: #8b8b8b;
+        background-color: #2679ff;
         color: #ffffff;
     }
 
@@ -236,9 +237,21 @@
 /*|| HOME - HERO SECTION ||*/
 
     .hero-section {
-        display: inline-block;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 60vh;
+        width: 100vw;
+        max-width: 100%;
+        text-align: left;
+        padding: 15rem 8rem;
+        background-image: url("/Files/Coding-hero-img.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
     }
-    .hero-container::before {
+    .hero-section::before {
         content: "";
         position: absolute;
         top: 0;
@@ -249,112 +262,113 @@
         z-index: 0;
     }
     .hero-container {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        height: 100vh;
-        width: 100vw;
-        text-align: center;
-        padding: 2rem;
-        padding-top: 60;
-        background-image: url("/Files/Banner.png");
-        background-size: cover;
-        background-position: center;
-        background-repeat: no-repeat;
         position: relative;
-    }
-    .hero-container h1, .hero-container p {
         z-index: 1;
+        max-width: 55%;
     }
-    .hero-logo {
-        align-self: center;
-        width: 30%;
-        height: auto;
-        z-index: 1;
+    .hero-container h1 {
+        margin-bottom: 0;
+    }
+    .hero-container h3 {
+        margin-bottom: 0;
+        font-weight: 500;
+        font-size: 1.4rem;
+    }
+    .hero-container p {
+        font-weight: 400;
+        margin-bottom: 1rem;
     }
 
 
 /*|| HOME - ROI SECTION ||*/
 
-    .roi-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .roi-container {
-        display: grid;
-        grid-template-columns: auto auto;
-        gap: 30px;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
+    .roi-section, .technical-skills-section, .trusted-by-section {
+        background-color: #101624;
         max-width: 100%;
-        padding: 4rem 3rem;
+    }
+    .roi-section-columns {
+        display: grid;
+        grid-template-columns: 60% 40%;
+        gap: 0;
+        max-width: 100%;
         margin: 0 auto;
         box-sizing: border-box;
     }
+    .roi-container {
+        max-width: 100%;
+        padding: 8rem 3rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+    .roi-img-container {
+        max-width: 100%;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
     .roi-section img {
-        height: 500px;
-        width: auto;
-        border-radius: 8px;
-        border: 1px solid #dfdfdf;
+        position: relative;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
     }
 
 
-/*|| HOME - ______ SECTION ||*/
+/*|| HOME - TECHNICAL SKILLS & MY APPROACH SECTION ||*/
 
-    .double-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .double-section-twin-columns {
+    .technical-skills-section-twin-columns {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 50% 50%;
         width: 100%;
         max-width: 100%;
-        gap: 30px;
+        gap: 0;
         box-sizing: border-box;
         margin: 0 auto;
     }
     .double-section-left-column {
         width: 100%;
         max-width: 100%;
-        padding: 4rem 3rem;
-        border-radius: 5px;
+        padding: 8rem 3rem;
         background-color: #000000;
-        box-shadow: 0px 0px 10px #dfdfdf;
     }
     .double-section-right-column {
         width: 100%;
         max-width: 100%;
-        padding: 4rem 3rem;
-        border-radius: 5px;
+        padding: 8rem 3rem;
         background-color: #f5f5f5;
-        box-shadow: 0px 0px 10px #dfdfdf;
     }
 
-/*|| HOME - ABOUT ME SECTION ||*/
 
-    .about-me-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .about-me-container {
-        display: grid;
-        grid-template-columns: auto auto;
+/*|| HOME - TRUSTED BY SECTION ||*/
+
+    .trusted-by-container {
+        display: block;
         background-color: #f5f5f5;
         border-radius: 5px;
         box-shadow: 0px 0px 10px #dfdfdf;
         max-width: 100%;
-        padding: 4rem 3rem;
+        padding: 8rem 3rem;
         margin: 0 auto;
         box-sizing: border-box;
+        border: 1px solid red;
     }
-    .about-me-section img {
-        height: 500px;
-        width: auto;
-        border-radius: 8px;
-        border: 1px solid #dfdfdf;
+    .trusted-by-gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+        width: 100%;
+        margin: 0 auto; 
+        box-sizing: border-box;
+        border: 1px solid red;
     }
+    .trusted-by-gallery figure {
+        width: 10px;
+        height: 10px;
+        margin: 10px;
+        object-fit: cover;
+        border: 1px solid red;
+    }
+
 
 /*|| HOME - CORE PROGRAMMES SECTION ||*/
 
@@ -399,34 +413,7 @@
         color: #e30320;
     }
 
-/*|| HOME - TRANSFORMATIONS PREVIEW SECTION ||*/
 
-    .transformations-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .transformations-container {
-        display: grid;
-        grid-template-columns: auto auto;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
-    }
-    .gallery {
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-        width: 75vw;
-        margin: 20px auto;
-    }
-    figure {
-        margin: 10px;
-        padding: 0px;
-        position: relative;
-    }
 
 /*|| HOME - MY APPROACH SECTION ||*/
 
@@ -812,6 +799,7 @@
         width: 100%;
         max-width: 100%;
     }
+    /*
     figure img {
         width: 384px;
         height: 384px;
@@ -823,6 +811,7 @@
         z-index: 1;
         position: relative;
     }
+    */
 
 /*|| APPLY NOW PAGE - FIND US SECTION ||*/
 
