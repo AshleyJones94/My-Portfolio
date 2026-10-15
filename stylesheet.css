@@ -61,15 +61,7 @@
         margin-bottom: 1rem;
         display: inline-block;
     }
-    .privacy-policy-container ul {
-        font-family: "Montserrat", sans-serif;
-        font-size: 1rem;
-        font-weight: 300;
-        line-height: 1.5;
-        margin-bottom: 1rem;
-        display: inline-block;
-        padding-left: 30px;
-    }
+
 
 /*|| BUTTONS ||*/
 
@@ -288,9 +280,10 @@
 
 /*|| HOME - TURNING IDEAS SECTION ||*/
 
-    .turningideas-section, .technical-skills-section, .trusted-by-section, .services-section, .faq-section, .learn-section {
+    .turningideas-section, .technical-skills-section, .trusted-by-section, .services-section, .faq-section, .learn-section, .about-page-about-section, .services-double-section, .comparison-table-section, .gallery-section, .apply-now-section, .find-us-section, .technical-skills-table-section, .projects-section, .privacy-policy-section, .terms-of-service-section {
         background-color: #040812;
         max-width: 100%;
+        padding: 0;
     }
     .turningideas-section-columns {
         display: grid;
@@ -320,7 +313,7 @@
     }
 
 
-/*|| HOME - TECHNICAL SKILLS & MY APPROACH SECTION ||*/
+/*|| TECHNICAL SKILLS & MY APPROACH SECTION (HOME) ||*/
 
     .technical-skills-section-double-columns {
         display: grid;
@@ -347,6 +340,18 @@
 
 /*|| HOME - TRUSTED BY SECTION ||*/
 
+    .trusted-by-section {
+        padding: 10rem 5rem;
+        text-align: center;
+    }
+    .trusted-by-section-header-text {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 20rem;
+    }
+    .trusted-section p {
+        margin-bottom: 2rem;
+    }
     .trusted-by-container {
         display: block;
         background-color: #f5f5f5;
@@ -357,19 +362,48 @@
     }
     .trusted-by-gallery {
         display: grid;
-        grid-template-columns: auto auto auto auto;
-        gap: 0px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
         justify-content: space-evenly;
         width: 100%;
+        max-width: 100%;
         margin: 0 auto; 
+        margin-bottom: 2rem;
         box-sizing: border-box;
     }
-    .trusted-by-gallery img {
-        width: 250px;
-        height: 250px;
-        margin: 10px;
-        object-fit: contain;
+    .trusted-by-gallery figure {
+        display: block;
+        background: linear-gradient(40deg,rgba(4, 8, 18, 1) 50%, rgba(38, 121, 255, 1) 100%);
+        border: 1px solid rgba(38, 121, 255, 0.5);
+        border-radius: 15px;
+        height: 350px;
+        width: 100%;
+        padding: 1rem 1rem;
+        text-align: left;
     }
+    .trusted-by-gallery img {
+        width: 100%;
+        height: 50%;
+        margin: 0px;
+        margin-bottom: 1rem;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+    .figure-text-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .figure-text-container h3 {
+        margin-bottom: 0;
+    }
+    .view-card-container {
+        display: flex;
+    }
+    .figure-text-container button {
+        padding: 0.5rem;
+    }
+
+    
 
 
 /*|| HOME - SERVICES SECTION ||*/
@@ -443,13 +477,12 @@
 /*|| HOME - LEARN. BUILD. IMPROVE. SECTION ||*/
 
     .learn-section {
-        padding: 10rem 5rem;
         text-align: center;
     }
     .learn-section-header-text {
         width: 100%;
         max-width: 100%;
-        padding: 0 20rem;
+        padding: 5rem 20rem 0 20rem;
     }
     .learn-section p {
         margin-bottom: 2rem;
@@ -460,6 +493,7 @@
         width: 100%;
         max-width: 100%;
         gap: 1rem;
+        padding: 0 3rem;
         box-sizing: border-box;
         margin: 0 auto;
     }
@@ -467,9 +501,9 @@
         width: 100%;
         max-width: 100%;
         padding: 2rem 2rem;
-        border-radius: 5px;
+        border-radius: 15px;
         background: linear-gradient(40deg,rgba(4, 8, 18, 1) 50%, rgba(38, 121, 255, 1) 100%);
-        border: 1px solid #2679ff;
+        border: 1px solid rgba(38, 121, 255, 0.5);
         text-align: left;
     }
     .learn-column h3 {
@@ -528,7 +562,7 @@
         display: block;
         background-color: #f5f5f5;
         max-width: 100%;
-        padding: 8rem 3rem;
+        padding: 8rem 5rem;
         margin: 0 auto;
         box-sizing: border-box;
     }
@@ -546,7 +580,7 @@
         
         
 
-/*|| HOME - CONTACT ME SECTION ||*/
+/*|| CONTACT ME SECTION (HOME) ||*/
 
     .contactme-section {
         background-color: #000000;
@@ -603,7 +637,7 @@
         position: relative;
         width: auto;
         height: 35px;
-        background: #8b8b8b;
+        background: #dfdfdf;
         outline: none;
         border-radius: 5px;
         border: 1px solid #323232;
@@ -615,7 +649,7 @@
         font-weight: 300;
         transform: 0.2s;
         transition: background-color 0.3s ease;
-        color: #ffffff;
+        color: #000000;
     }
     .options {
         max-width: 1000px;
@@ -639,7 +673,7 @@
     .input-container-block textarea {
         width: 100%;
         height: 200px;
-        background: #8b8b8b;
+        background: #dfdfdf;
         border-radius: 5px;
         border: 1px solid #323232;
         padding: 10px 10px;
@@ -649,7 +683,7 @@
         font-weight: 300;
         transform: 0.2s;
         transition: background-color 0.3s ease;
-        color: #ffffff;
+        color: #000000;
     }
 
 
@@ -658,7 +692,173 @@
 
 
 
-/*|| HOME - FOOTER SECTION ||*/
+
+
+
+
+
+
+/*|| ABOUT ME SECTION (ABOUT) ||*/
+
+    .about-me-columns {
+        display: grid;
+        grid-template-columns: 60% 40%;
+        gap: 0;
+        max-width: 100%;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    .about-me-container {
+        max-width: 100%;
+        padding: 8rem 3rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+    .about-me-img-container {
+        max-width: 100%;
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+    .about-me-img-container img {
+        position: relative;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
+
+
+
+
+/*|| SERVICES ||*/
+
+    .services-double-section-twin-columns {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        max-width: 100%;
+        gap: 30px;
+        box-sizing: border-box;
+        margin: 0 auto;
+    }
+    .services-double-section-left-column {
+        width: 100%;
+        max-width: 100%;
+        padding: 4rem 3rem;
+        border-radius: 5px;
+        background-color: #000000;
+        box-shadow: 0px 0px 10px #dfdfdf;
+    }
+    .services-double-section-right-column {
+        width: 100%;
+        max-width: 100%;
+        padding: 4rem 3rem;
+        border-radius: 5px;
+        background-color: #f5f5f5;
+        box-shadow: 0px 0px 10px #dfdfdf;
+    }
+    .services-double-section img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 2rem;
+    }
+
+/*|| TECHNICAL SKILLS TABLE ||*/
+
+    .technical-skills-table-container {
+        display: block;
+        background-color: transparent;
+        max-width: 100%;
+        padding: 8rem 3rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    .technical-skills-table {
+        width: 100%;
+        max-width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+    } 
+    .technical-skills-table th {
+        font-family: "Montserrat", sans-serif;
+        color: #2679ff;
+        font-size: 1rem;
+        font-weight: 600;
+        text-align: left;
+        padding: 0.6rem 0;
+        border-bottom: 1px solid #323232;
+    }
+    .technical-skills-table td {
+        font-family: "Montserrat", sans-serif;
+        color: #ffffff;
+        font-size: 1rem;
+        font-weight: 300;
+        text-align: left;
+        padding: 0.6rem 0;
+        border-bottom: 1px solid #323232;
+    }
+    .td-card {
+        display: block;
+        width: 100%;
+        padding: 0.3rem 0.5rem;
+        background-color: #001352;
+        border-radius: 10px;
+        font-size: 0.9rem;
+        font-weight: 300;
+    }
+
+
+/*|| FIND US SECTION (CONTACT PAGE) ||*/
+
+    .find-us-section {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        padding-top: 0;
+    }
+    .find-us-container {
+        display: block;
+        background-color: #f5f5f5;
+        max-width: 100%;
+        padding: 8rem 5rem;
+        margin: 0 auto;
+        margin-bottom: 0;
+        box-sizing: border-box;
+    }
+
+
+/* || PRIVACY POLICY & TERMS OF SERVICE || */
+
+    .privacy-policy-container, .terms-of-service-container {
+        display: block;
+        background-color: #f5f5f5;
+        max-width: 100%;
+        padding: 4rem 3rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    .privacy-policy-container ul, .terms-of-service-container ul {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1rem;
+        font-weight: 300;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+        display: inline-block;
+        padding-left: 30px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+/*|| FOOTER SECTION ||*/
 
     .footer-section {
         background-color: #ffffff;
@@ -720,231 +920,54 @@
     }
     .footer-column a:hover {
         color: #2679ff;
-        border-bottom: 2px solid #2679ff;text-decoration: none;
+        border-bottom: 2px solid #2679ff;
+        text-decoration: none;
         cursor: pointer;
         font-weight: 500;
         transform: color 0.3s;
     }
-    .fa-square-facebook {
-        padding: 5px;
-        font-size: 30px;
-        width: 40px;
-        text-align: center;
-        text-decoration: none;
-        background-color: transparent;
-        color: #000000;
-        }
-    .fa-square-facebook:hover {
-        color: #2679ff;
+    .footer-column input {
+        border: 1px solid #a8a8a8;   
     }
-    .fa-square-instagram {
-        padding: 5px;
-        font-size: 30px;
-        width: 40px;
-        text-align: center;
-        text-decoration: none;
-        background-color: transparent;
-        color: #000000;
-        }
-    .fa-square-instagram:hover {
-        color: #2679ff;
-    }
-    .fa-linkedin {
-        padding: 5px;
-        font-size: 30px;
-        width: 40px;
-        text-align: center;
-        text-decoration: none;
-        background-color: transparent;
-        color: #000000;
-        }
-    .fa-linkedin:hover {
-        color: #2679ff;
-    }
-
-
-
-
-
-/*|| ABOUT - ABOUT ME SECTION ||*/
-
-    .about-page-about-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .about-page-about-container {
-        display: grid;
-        grid-template-columns: auto auto;
-        gap: 30px;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
-    }
-    .about-page-about-section img {
-        height: 500px;
-        width: auto;
-        border-radius: 8px;
-        border: 1px solid #dfdfdf;
-    }
-
-/*|| SERVICES ||*/
-
-    .services-double-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .services-double-section-twin-columns {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        width: 100%;
-        max-width: 100%;
-        gap: 30px;
-        box-sizing: border-box;
-        margin: 0 auto;
-    }
-    .services-double-section-left-column {
-        width: 100%;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        border-radius: 5px;
-        background-color: #000000;
-        box-shadow: 0px 0px 10px #dfdfdf;
-    }
-    .services-double-section-right-column {
-        width: 100%;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        border-radius: 5px;
-        background-color: #f5f5f5;
-        box-shadow: 0px 0px 10px #dfdfdf;
-    }
-    .services-double-section img {
-        width: 100%;
-        height: 300px;
-        object-fit: cover;
-        border-radius: 8px;
-        margin-bottom: 2rem;
-    }
-
-/*|| COMPARISON TABLE ||*/
-
-    .comparison-table-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .comparison-table-container {
+    .submit-btn {
         display: inline-block;
-        background-color: #f5f5f5;
+        position: relative;
+        margin: 0 0;
+        padding: 1rem 3rem;
+        border: none;
         border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
-    }
-    .comparison-table {
-        width: 100%;
-        border-collapse: collapse;
-        table-layout: fixed;
-        text-align: center;
-        border: 1px solid #f0f0f0;
-    }
-    th:first-child, td:first-child {
-        width: 30%;
-    }
-    th:not(:first-child), td:not(:first-child) {
-        width: 15%;
-    }
-    .comparison-table th, .comparison-table td {
+        transform: 0.2s;
+        transition: background-color 0.3s ease;
+        background-color: #2679ff;
+        border: 1px solid transparent;
         font-family: "Montserrat", sans-serif;
-        font-size: 1rem;
+        font-size: 0.9rem;
         font-weight: 600;
-        text-align: center;
-        padding: 5px;
-        border: 1px solid #f0f0f0;
-    }
-    .red-cell {
-        font-family: "Montserrat", sans-serif;
-        font-size: 1rem;
-        font-weight: 600;
-        background-color: #e30320;
         color: #ffffff;
     }
-
-/*|| TRANSFORMATIONS PAGE - GALLERY SECTION ||*/
-    .gallery-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
+    .submit-btn a {
+        text-decoration: none;
+        color: #ffffff;
     }
-    .gallery-container {
-        display: inline-block;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        width: 100%;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
+    .submit-btn:hover {
+        cursor: pointer;
+        color: #a8a8a8;
+        background-color: #001352;
     }
-    .gallery {
-        display: grid;
-        grid-template-columns: auto auto auto;
-        width: 100%;
-        max-width: 100%;
-    }
-    /*
-    figure img {
-        width: 384px;
-        height: 384px;
-        object-fit: cover;
-        object-position:top;
-        padding: 0px;
-        box-shadow: 0px 0px 5px #ccc;
-        border-radius: 10px;
-        z-index: 1;
-        position: relative;
-    }
-    */
-
-/*|| APPLY NOW PAGE - FIND US SECTION ||*/
-
-    .find-us-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .find-us-container {
-        display: block;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
+    .fa-square-facebook, .fa-square-instagram, .fa-linkedin {
+        padding: 5px;
+        font-size: 30px;
+        width: 40px;
+        text-align: center;
+        text-decoration: none;
+        background-color: transparent;
+        color: #000000;
+        }
+    .fa-square-facebook:hover, .fa-square-instagram:hover, .fa-linkedin:hover {
+        color: #2679ff;
     }
 
 
-/* || PRIVACY POLICY || */
-
-    .privacy-policy-section {
-        background-color: #ffffff;
-        padding: 1.5rem 4rem;
-    }
-    .privacy-policy-container {
-        display: block;
-        background-color: #f5f5f5;
-        border-radius: 5px;
-        box-shadow: 0px 0px 10px #dfdfdf;
-        max-width: 100%;
-        padding: 4rem 3rem;
-        margin: 0 auto;
-        box-sizing: border-box;
-    }
 
 
 
