@@ -25,7 +25,9 @@
                         <li><a href="/projects.html">PROJECTS</a></li>
                         <li><a href="/contact-me.html">CONTACT ME</a></li>
                     </ul>
-                    <div class="button-container"><button type="button" class="btn-1"><a href="/applynow.html" target="_self">CONTACT ME</a></button></div>
+                    <div class="button-container">
+                        <a type="button" class="btn btn-1" href="/contact-me.html" target="_self">CONTACT ME</a>
+                    </div>
                 </div>
             </div>
         </header>
@@ -33,12 +35,13 @@
     <!-- CONTACT ME SECTION -->
         <section class="contactme-section">
             <div class="contactme-container">
-                <h2 class="text-color-1">Have an opportunity in mind? Get In Touch</h2>
-
+                <div class="contactme-header-text-container">
+                    <h2 class="color-1">Have an opportunity in mind? Get In Touch</h2>
+                </div>
                 <form action="form-handler.php" method="post">
 
                     <div class="input-block">
-                        <h3 class="text-color-1">Your Details</h3>
+                        <h3 class="color-1">Your Details</h3>
                         <div class="input-container-grid">
                             <label for="yourname">Your Name</label>
                             <input type="text" id="yourname" name="yourname">
@@ -50,14 +53,14 @@
                     </div>
 
                     <div class="input-block">
-                        <h3 class="text-color-1">Your Message</h3>
+                        <h3 class="color-1">Your Message</h3>
                         <div class="input-container-block">
                             <textarea class="textarea" rows="30" cols="50"></textarea>
                         </div>
                     </div>
                     
                     <div class="input-block">
-                        <h3 class="text-color-1">How did you hear about me?</h3>
+                        <h3 class="color-1">How did you hear about me?</h3>
                         <div class="input-container-grid">
                             <div class="options">
                                 <select id="source">
@@ -71,10 +74,10 @@
                     </div>
 
                     <div class="input-block">
-                        <h3 class="text-color-1">Marketing Preferences</h3>
+                        <h3 class="color-1">Marketing Preferences</h3>
                         <div class="input-container-block">
-                            <p class="text-color-1">Would you like to receive free content, news and insights, and exclusive promotions?</p>
-                            <p class="text-color-1">You can opt out at any time.</p>
+                            <p class="color-1">Would you like to receive free content, news and insights, and exclusive promotions?</p>
+                            <p class="color-1">You can opt out at any time.</p>
                             <div class="options">
                                 <label><input type="button" name="goals" value="Yes"></label>
                                 <label><input type="button" name="goals" value="No"></label>
@@ -83,28 +86,11 @@
                     </div>
 
                     <div class="input-block">
-                        <p class="text-color-1">By clicking 'Submit', you have read and understood our privacy policy and terms and conditions.</p>
-                        <div><input type="button" value="Submit" class="btn-1"></div>
+                        <p class="color-1">By clicking 'Submit', you have read and understood our privacy policy and terms and conditions.</p>
+                        <input type="button" value="Submit" class="btn-1 input-btn">
                     </div>
                     
                 </form>
-            </div>
-        </section>
-
-        <!-- FIND US SECTION -->
-
-        <section class="find-us-section">
-            <div class="find-us-container">
-                <h2 class="text-color-3">Find Us</h2>
-                <iframe
-                    width="100%"
-                    height="600"
-                    frameborder="0"
-                    scrolling="yes"
-                    marginheight="0"
-                    marginwidth="0"
-                    src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2120.170151168358!2d-1.1529709755473327!3d53.135378650993665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2suk!4v1790596750020!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
-                </iframe>
             </div>
         </section>
         
@@ -126,6 +112,7 @@
                         <h3>POLICIES</h3>
                         <ul>
                             <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="/cookie-policy.html">Cookie Policy</a></li>
                             <li><a href="/terms-of-service.html">Terms of Service</a></li>
                         </ul>
                     </div>
@@ -141,9 +128,9 @@
                         <div>
                             <p>Monthly digest of what's new and exciting from us.</p><br>
                         </div>
-                        <div>
+                        <div class="subscribe-btn-block">
                             <input type="text" id="email" name="email" placeholder="Email address">
-                            <input type="button" value="Submit" class="btn-red">
+                            <input type="button" value="Submit" class="submit-btn">
                         </div>
                     </div>
                 </div>
@@ -153,9 +140,9 @@
                         <p>&copy; BUSINESS NAME. All Rights Reserved.</p>
                     </div>
                     <div>
-                        <i class="fa-brands fa-square-facebook" href="www.facebook.com"></i>
-                        <i class="fa-brands fa-square-instagram" href="www.instagram.com"></i>
-                        <i class="fa-brands fa-linkedin" href="www.linkedin.com"></i>
+                        <a href="https://en-gb.facebook.com" target="_blank"><i class="fa-brands fa-square-facebook"></i></a>
+                        <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://uk.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
                     </div>
                 </div>
             </footer>
