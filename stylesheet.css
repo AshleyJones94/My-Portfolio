@@ -1041,9 +1041,8 @@
         gap: 10px;
         width: 100%;
         max-width: 100%;
-        padding: 1.5rem 4rem;
+        padding: 2rem 4rem;
         box-sizing: border-box;
-        border: 1px solid red;
     }
     .footer-container-block {
         width: 100%;
@@ -1052,9 +1051,8 @@
         box-sizing: border-box;
         justify-content: space-between;
         align-items: center;
-        padding: 0rem 4rem 2rem 4rem;
+        padding: 0.5rem 4rem 2rem 4rem;
         border-top: 1px solid #dfdfdf;
-        border: 1px solid green;
     }
     .footer-column {
         width: 100%;
@@ -1130,13 +1128,14 @@
         background-color: rgb(23, 78, 167);
     }
     .fa-square-facebook, .fa-square-instagram, .fa-linkedin {
-        padding: 5px;
+        padding: 0;
         font-size: 30px;
-        width: 40px;
+        width: auto;
+        margin-left: 0.3rem;
         text-align: center;
         text-decoration: none;
         background-color: transparent;
-        color: rgba(38, 121, 255, 1);
+        color: rgba(32, 32, 32, 1);
         }
     .fa-square-facebook:hover, .fa-square-instagram:hover, .fa-linkedin:hover {
         cursor: pointer;
