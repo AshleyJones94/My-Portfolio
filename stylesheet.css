@@ -116,7 +116,7 @@
     .nav-container {
         width: 100%;
         position: relative;
-        padding: 0.5rem 1rem;
+        padding: 0.5rem;
         box-sizing: border-box;
         z-index: 1;
         align-items: center;
@@ -129,9 +129,9 @@
         display: flex;
         position: static;
         box-sizing: border-box;
+        gap: 1rem;
     }
     .logo-container {
-        padding-right: 2rem;
         float: left;
         position: relative;
         box-sizing: border-box;
@@ -163,16 +163,32 @@
         color: rgba(38, 121, 255, 1);
         border-bottom: 2px solid rgba(38, 121, 255, 1);
     }
-    .nav-button-container button {
-        padding: 0rem 1rem;
+    .nav-btn {
+        padding: 0.5rem 1rem;
     }
-    /* Extra small devices (phones, 600px and down) */
-    @media only screen and (max-width: 600px) {
-        .nav-container {padding-bottom: 1rem}
-        .nav-menu {display: flex;flex-wrap: wrap;justify-content: center;padding: 0rem 0rem;}
-        .nav-ul {display:flex;flex-wrap: wrap;gap: 0.5rem 1.5rem;justify-content: center;}
-        .nav-button-container {display: none;}
+    /* <855px */
+    @media only screen and (max-width: 854px) {
+        .nav-menu {display: flex;flex-wrap: wrap;justify-content: space-between;}
+        .nav-btn {padding: 0.75rem 1rem}
     }
+
+    /* <825px */
+    @media only screen and (max-width: 825px) {
+        .nav-ul {}
+        .nav-btn {padding: 0.75rem 0.5rem}
+    }
+
+
+
+
+
+    /*         
+
+    .nav-ul {display:flex;flex-wrap: wrap;gap: 2rem;justify-content: center;}
+    */
+
+
+
     
 
 
@@ -235,7 +251,9 @@
         height: 40px;
         padding: 0.6rem 2rem;
     }
-    @media (max-width: 500px) {
+
+    /* ES Devices (Phones, Portrait, <575px) */
+    @media only screen and (max-width: 575px) {
     .hero-section {padding: 6rem 2rem}
     .hero-container {max-width: 100%;padding:0;}
     .hero-container h1 {font-size: 5vh;line-height: 1;}
@@ -243,14 +261,23 @@
     .hero-button-container {display:flex;flex-direction: column;gap:0.5rem;max-width: 50%;position: relative;left:25%;text-align: center;}
     }
 
+    /* S Devices (Tablets/Large Phones, Portrait, 767px>) */
+    @media only screen and (max-width: 767px) {}
 
-    /* Extra small devices (portrait phones, <600px) */
-    @media only screen and (max-width: 600px) {
-        .nav-container {padding-bottom: 1rem}
-        .nav-menu {display: flex;flex-wrap: wrap;justify-content: center;padding: 0rem 0rem;}
-        .nav-ul {display:flex;flex-wrap: wrap;gap: 0.5rem 1.5rem;justify-content: center;}
-        .nav-button-container {display: none;}
-    }
+    /* S Devices (Tablets/Large Phones, Landscape) */
+    @media only screen and (orientation: landscape) {}
+
+    /* M Devices (Tablets, Portrait, 899px>) */
+    @media only screen and (max-width: 899px) {}
+
+    /* M Devices (Tablets, Landscape) */
+    @media only screen and (orientation: landscape) {}
+
+    /* L Devices (Laptops/Desktops, 1399px>) */
+    @media only screen and (max-width: 1399px) {}
+
+    /* XL Devices (Large Laptops/Desktops, 1400px>) */
+    @media only screen and (max-width: 1400px) {}
 
 
 /* TURNING IDEAS SECTION (HOME PAGE) */
@@ -1025,6 +1052,10 @@
     }
     .find-us-map-container h2 {
         display: inline;
+    }
+
+    @media only screen and (max-width: 575px) {
+
     }
 
 
