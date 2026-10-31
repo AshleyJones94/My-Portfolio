@@ -166,39 +166,6 @@
         padding: 0.5rem 1rem;
     }
 
-    /* <1290px */
-    @media only screen and (max-width: 1290px) {
-
-    }
-
-    /* <1040px */
-    @media only screen and (max-width: 1040px) {
-        .nav-section {
-            display: none;
-        }
-    }
-    /* 1040px> */
-    @media only screen and (min-width: 1040px) {
-        .mobile-nav-section {
-            display: none;
-        }
-    }
-
-    /* <855px */
-    @media only screen and (max-width: 854px) {
-        .nav-menu {display: flex;flex-wrap: wrap;justify-content: space-between;}
-    }
-
-    /* <725px */
-    @media only screen and (max-width: 725) {
-        .nav-ul {}
-    }
-
-
-    /*         
-    .nav-ul {display:flex;flex-wrap: wrap;gap: 2rem;justify-content: center;}
-    */
-
 
 /* MOBILE NAV SECTION */
 
@@ -252,9 +219,32 @@
         border-bottom: 2px solid rgba(38, 121, 255, 1);
     }
 
+/* NAVIGATION BREAKPOINTS */
 
-
-
+    /* <1050px */
+    @media only screen and (max-width: 1050px) {
+        .nav-ul {gap: 4.5rem;}
+    }
+    /* <900px */
+    @media only screen and (max-width: 900px) {
+        .nav-ul {gap: 4rem;}
+    }
+    /* <850px */
+    @media only screen and (max-width: 850px) {
+        .nav-ul {gap: 3.2rem;}
+    }
+    /* <800px */
+    @media only screen and (max-width: 800px) {
+        .nav-section {
+            display: none;
+        }
+    }
+    /* 800px> */
+    @media only screen and (min-width: 800px) {
+        .mobile-nav-section {
+            display: none;
+        }
+    }
 
 
 /* HERO SECTION (HOME PAGE) */
