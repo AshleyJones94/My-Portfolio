@@ -9,9 +9,40 @@
         <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
         <script src="https://kit.fontawesome.com/049806f492.js" crossorigin="anonymous"></script>
 
-        <title>FTS Website - Services</title>
+        <title>My Portfolio - Skills Page</title>
     </head>
     <body>
+
+    <!-- MOBILE NAVIGATION -->
+        <section class="mobile-container">
+            <div class="mobile-nav-section">
+                <a href="/index.html" class="logo-link">
+                    <img src="/Files/Logo-small.png" alt="Logo" class="logo-s">
+                </a>
+                <ul id="Links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/skills.html">Skills</a></li>
+                    <li><a href="/projects.html">Projects</a></li>
+                    <li><a href="/contact-me.html">Contact Me</a></li>
+                </ul>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <i class="fa fa-bars"></i>
+                </a>
+            </div>
+        </section>
+
+        <script>
+            /* Toggle between showing and hiding the navigation menu links when the user clicks on the hamburger menu / bar icon */
+                function myFunction() {
+                    var x = document.getElementById("Links");
+                    if (x.style.display === "block") {
+                        x.style.display = "none";
+                    } else {
+                        x.style.display = "block";
+                    }
+                }
+        </script>
 
     <!-- NAVIGATION SECTION -->
         <header class="nav-section">    
@@ -19,11 +50,11 @@
                 <div class="nav-menu">
                     <div class="logo-container"><img src="/Files/Logo-small.png" alt="Logo" class="logo-s"></div>
                     <ul class="nav-ul">
-                        <li><a href="/index.html">HOME</a></li>
-                        <li><a href="/about.html">ABOUT</a></li>
-                        <li><a href="/skills.html">SKILLS</a></li>
-                        <li><a href="/projects.html">PROJECTS</a></li>
-                        <li><a href="/contact-me.html">CONTACT ME</a></li>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/skills.html">Skills</a></li>
+                        <li><a href="/projects.html">Projects</a></li>
+                        <li><a href="/contact-me.html">Contact Me</a></li>
                     </ul>
                     <div class="nav-button-container">
                         <a type="button" class="btn btn-1" href="/contact-me.html" target="_self">CONTACT ME</a>

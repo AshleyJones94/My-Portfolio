@@ -69,7 +69,6 @@
         font-size: 0.9rem;
         font-weight: 600;
         text-decoration: none;
-        border: 1px solid rgba(211, 211, 211, 0.6);
     }
     .btn-1 {background-color: rgba(38, 121, 255, 1);color: rgba(255, 255, 255, 1)}
     .btn-2 {background-color: rgba(255, 255, 255, 1);color: rgba(0, 0, 0, 1)}
@@ -146,12 +145,12 @@
     }
     .nav-ul {
         font-family: "Montserrat", sans-serif;
-        font-size: 1rem;
-        font-weight: 600;
+        font-size: 0.9rem;
+        font-weight: 500;
         color: rgba(255, 255, 255, 1);
         list-style: none;
         display: flex;
-        gap: 2rem;
+        gap: 5rem;
         box-sizing: border-box;
     }
     .nav-ul a {
@@ -166,30 +165,94 @@
     .nav-btn {
         padding: 0.5rem 1rem;
     }
+
+    /* <1290px */
+    @media only screen and (max-width: 1290px) {
+
+    }
+
+    /* <1040px */
+    @media only screen and (max-width: 1040px) {
+        .nav-section {
+            display: none;
+        }
+    }
+    /* 1040px> */
+    @media only screen and (min-width: 1040px) {
+        .mobile-nav-section {
+            display: none;
+        }
+    }
+
     /* <855px */
     @media only screen and (max-width: 854px) {
         .nav-menu {display: flex;flex-wrap: wrap;justify-content: space-between;}
-        .nav-btn {padding: 0.75rem 1rem}
     }
 
-    /* <825px */
-    @media only screen and (max-width: 825px) {
+    /* <725px */
+    @media only screen and (max-width: 725) {
         .nav-ul {}
-        .nav-btn {padding: 0.75rem 0.5rem}
     }
-
-
-
 
 
     /*         
-
     .nav-ul {display:flex;flex-wrap: wrap;gap: 2rem;justify-content: center;}
     */
 
 
+/* MOBILE NAV SECTION */
 
-    
+    /* Style the navigation menu */
+
+    .mobile-container {
+        max-width: 100%;
+        margin: auto;
+        background-color: rgba(0, 0, 0, 1);
+        color: rgba(255, 255, 255, 1);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .mobile-nav-section {
+        background-color: rgba(0, 0, 0, 1);
+        position: relative;
+    }
+
+    /* Hide the links inside the navigation menu (except for logo/home) */
+    .mobile-nav-section #Links {
+        display: none;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Style navigation menu links */
+    .mobile-nav-section a {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 1);
+        text-decoration: none;
+        padding: 14px 16px;
+        display: block;
+    }
+
+    /* Style the hamburger menu */
+    .mobile-nav-section a.icon {
+        background-color: rgba(0, 0, 0, 1);
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    /* Add a blue background color on mouse-over */
+    .mobile-nav-section a:hover {
+        color: rgba(38, 121, 255, 1);
+        border-bottom: 2px solid rgba(38, 121, 255, 1);
+    }
+
+
 
 
 
