@@ -154,12 +154,6 @@
         gap: 2rem;
         box-sizing: border-box;
     }
-    @media (max-width: 500px) {
-    .nav-container {padding-bottom: 1rem}
-    .nav-menu {display: flex;flex-wrap: wrap;justify-content: center;padding: 0rem 0rem;}
-    .nav-ul {display:flex;flex-wrap: wrap;gap: 0.5rem 1.5rem;justify-content: center;}
-    .nav-button-container {display: none;}
-    }
     .nav-ul a {
         color: rgba(255, 255, 255, 1);
         text-decoration: none;
@@ -172,6 +166,15 @@
     .nav-button-container button {
         padding: 0rem 1rem;
     }
+    /* Extra small devices (phones, 600px and down) */
+    @media only screen and (max-width: 600px) {
+        .nav-container {padding-bottom: 1rem}
+        .nav-menu {display: flex;flex-wrap: wrap;justify-content: center;padding: 0rem 0rem;}
+        .nav-ul {display:flex;flex-wrap: wrap;gap: 0.5rem 1.5rem;justify-content: center;}
+        .nav-button-container {display: none;}
+    }
+    
+
 
 
 
@@ -239,6 +242,32 @@
     .hero-container h3 {font-size: 3vh;line-height: 1.4;}
     .hero-button-container {display:flex;flex-direction: column;gap:0.5rem;max-width: 50%;position: relative;left:25%;text-align: center;}
     }
+
+
+/* Extra small devices (phones, 600px and down) */
+    @media only screen and (max-width: 600px) {
+        .nav-container {padding-bottom: 1rem}
+        .nav-menu {display: flex;flex-wrap: wrap;justify-content: center;padding: 0rem 0rem;}
+        .nav-ul {display:flex;flex-wrap: wrap;gap: 0.5rem 1.5rem;justify-content: center;}
+        .nav-button-container {display: none;}
+    }
+    /* Small devices (portrait tablets and large phones, 600px and up) */
+    @media only screen and (min-width: 600px) {}
+
+    /* Small devices (landscape tablets and large phones, 600px and up) */
+
+    @media only screen and (orientation: landscape) {
+    body {
+        background-color: lightblue;
+    }
+    }
+    /* Medium devices (landscape tablets, 768px and up) */
+    @media only screen and (min-width: 768px) {}
+    /* Large devices (laptops/desktops, 992px and up) */
+    @media only screen and (min-width: 992px) {}
+    /* Extra large devices (large laptops and desktops, 1200px and up) */
+    @media only screen and (min-width: 1200px) {}
+
 
 
 /* TURNING IDEAS SECTION (HOME PAGE) */
