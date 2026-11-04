@@ -118,7 +118,7 @@
     .btn-3:hover {
         background-color: rgba(38, 121, 255, 1);
         border: 2px solid rgba(38, 121, 255, 1);
-        color: rgba(0, 0, 0s, 1);
+        color: rgba(255, 255, 255, 1);
     }
 
     @media (max-width: 500px) {
@@ -610,34 +610,48 @@
         flex-direction: column;
     }
 
-    @media only screen and (max-width: 1000px) {
-        .trusted-by-text-container h2 {
-            font-size: 2rem;
-            text-underline-offset: 0.6rem;
-        }
-        .trusted-by-container p {
-            font-size: 1.2rem;
-        }
+    @media only screen and (max-width: ___) {
         .figure-text-container h3 {
-            font-size: 1.3rem;
+            font-size: ;
         }
         .figure-text-container p {
-            font-size: 1rem;
+            font-size: ;
         }
     }
 
-    @media only screen and (max-width: 900px) {
+    @media only screen and (max-width: ___) {
+        .figure-text-container h3 {
+            font-size: ;
+        }
+        .figure-text-container p {
+            font-size: ;
+        }
+        .trusted-by-text-container h2 {
+            font-size: ;
+            text-underline-offset: ;
+        }
+        .trusted-by-container p {
+            font-size: ;
+        }
+    }
+
+    @media only screen and (max-width: ___) {
+        .figure-text-container h3 {
+            font-size: ;
+        }
+        .figure-text-container p {
+            font-size: ;
+        }
+    }
+
+
+
+
+
+    @media only screen and (max-width: ) {
         .trusted-by-gallery {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 1rem;
-        }
-    }
-
-    @media only screen and (max-width: 700px) {
-        .trusted-by-gallery {
-            display: grid;
-            grid-template-columns: repeat(1, minmax(0, 1fr));
             gap: 1rem;
         }
     }
@@ -1001,9 +1015,8 @@
         text-align: center;
         width: 100%;
         max-width: 100%;
-        padding: 8rem 2rem;
-        padding-bottom: 0rem;
-        margin-bottom: 1rem;
+        padding: 0;
+        margin: 0;
         box-sizing: border-box;
     }
     .contactme-container {
@@ -1116,12 +1129,49 @@
         color: rgba(0, 0, 0, 1);
     }
 
-    @media only screen and (max-width: 1000px) {
-        .input-block h3 {
-            font-size: ;
-            text-underline-offset: 0.;
+    @media only screen and (max-width: 1275px) {
+        .contactme-container {
+            padding: 8rem 10rem;
         }
     }
+
+    @media only screen and (max-width: 1000px) {
+        .contactme-header-text-container h2 {
+            font-size: 2rem;
+            text-underline-offset: 0.6rem;
+        }
+    }
+
+    @media only screen and (max-width: 800px) {
+        .contactme-header-text-container h2 {
+            font-size: 1.8rem;
+            text-underline-offset: 0.5rem;
+        }
+        .contactme-container {
+            padding: 8rem 4rem;
+        }
+        .input-block h3 {
+            font-size: 1.1rem;
+        }
+        .input-block label {
+            font-size: 0.9rem;
+        }
+    }
+
+    @media only screen and (max-width: 575px) {
+        .contactme-header-text-container h2 {
+            font-size: 1.6rem;
+            text-underline-offset: 0.4rem;
+        }
+        .input-block h3 {
+            font-size: 1rem;
+        }
+        .input-block label {
+            font-size: 0.8rem;
+        }
+    }
+
+
 
 
 
@@ -1162,10 +1212,42 @@
         box-sizing: border-box;
     }
     .about-me-img-container img {
+        display: block;
         position: relative;
         object-fit: cover;
         width: 100%;
         height: 100%;
+    }
+
+    @media only screen and (max-width: 1000px) {
+        .about-me-container h2 {
+            font-size: 2rem;
+            text-underline-offset: 0.6rem;
+        }
+        .about-me-container p {
+            font-size: 1.2rem;
+        }
+    }
+
+    @media only screen and (max-width: 800px) {
+        .about-me-container h2 {
+            font-size: 2rem;
+            text-underline-offset: 0.6rem;
+        }
+        .about-me-container p {
+            font-size: 1.1rem;
+        }
+        .about-me-section-columns {
+            display: flex;
+            flex-direction: column;
+        }
+    }
+
+    @media only screen and (max-width: 600px) {
+        .about-me-container h1 {
+            font-size: 2.5rem;
+            text-underline-offset: 0.6rem;
+        }
     }
 
 
@@ -1217,6 +1299,47 @@
         border-radius: 10px;
         font-size: 0.9rem;
         font-weight: 300;
+    }
+
+    @media only screen and (max-width: 1000px) {
+        .technical-skills-text-container h2 {
+            font-size: 2rem;
+            text-underline-offset: 0.6rem;
+        }
+        .technical-skills-text-container p {
+            font-size: 1.2rem;
+        }
+    }
+
+    @media only screen and (max-width: 700px) {
+        .technical-skills-text-container h2 {
+            font-size: 1.5rem;
+            text-underline-offset: 0.6rem;
+        }
+        .technical-skills-text-container p {
+            font-size: 1.1rem;
+        }
+    }
+
+    @media only screen and (max-width: 600px) {
+        .technical-skills-text-container h1 {
+            font-size: 1.25rem;
+            text-underline-offset: 0.6rem;
+        }
+        .technical-skills-text-container p {
+            font-size: 1rem;
+        }
+        .technical-skills-table th, .technical-skills-table td {
+            font-size: 0.9rem;
+        }
+        .technical-skills-table tr {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+        .technical-skills-table th {
+            display: none;
+        }
     }
 
 
