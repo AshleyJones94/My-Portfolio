@@ -1001,17 +1001,18 @@
         text-align: center;
         width: 100%;
         max-width: 100%;
-        padding: 0;
-        padding-top: 2rem;
-        margin-bottom: 2rem;
+        padding: 8rem 2rem;
+        padding-bottom: 0rem;
+        margin-bottom: 1rem;
+        box-sizing: border-box;
     }
-
     .contactme-container {
         display: block;
         align-items: center;
         width: 100%;
         max-width: 100%;
         padding: 8rem 20rem;
+        padding-top: 0rem;
         margin: 0 auto;
         box-sizing: border-box;
     }
@@ -1028,6 +1029,14 @@
     .input-block h3 {
         padding-top: 0.5rem;
         margin-bottom: 0;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+    .input-block p {
+        font-size: 1rem;
+        font-weight: 300;
+        margin-bottom: 0.5rem;
     }
     .input-container-grid {
         display: grid;
@@ -1041,7 +1050,6 @@
         flex-direction: column;
         width: 100%;
         max-width: 100%;
-        border: 1px solid green;
     }
     label {
         color: rgba(255, 255, 255, 1);
@@ -1070,7 +1078,7 @@
         color: rgba(0, 0, 0, 1);
     }
     .input-btn {
-        height: 50px;
+        width: 25%;
     }
     .options {
         max-width: 100%;
@@ -1087,10 +1095,10 @@
     .options input:hover {
         cursor: pointer;
         color: rgba(255, 255, 255, 1);
-        background-color: rgba(32, 32, 32, 1);
+        background-color: rgba(100, 100, 100, 1);
     }
     .options input:active {
-        background-color: rgba(32, 32, 32, 1);
+        background-color: rgba(100, 100, 100, 1);
     }
     .input-container-block textarea {
         width: 100%;
@@ -1109,21 +1117,9 @@
     }
 
     @media only screen and (max-width: 1000px) {
-        .contactme-header-text-container h2 {
-            font-size: 2rem;
-            text-underline-offset: 0.6rem;
-        }
-        .learn-section-header-text p {
-            font-size: 1.2rem;
-        }
-        .learn-text-container h3 {
-            font-size: 1.3rem;
-        }
-        .learn-text-container p {
-            font-size: 1rem;
-        }
-        .card p {
-            font-size: 0.8rem;
+        .input-block h3 {
+            font-size: ;
+            text-underline-offset: 0.;
         }
     }
 
