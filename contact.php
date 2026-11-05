@@ -7,7 +7,9 @@ declare(strict_types=1);
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
-require __DIR__ . '/vendor/autoload.php';
+require __DIR__ . '/phpmailer/Exception.php';
+require __DIR__ . '/phpmailer/PHPMailer.php';
+require __DIR__ . '/phpmailer/SMTP.php';
 
 // ---- Settings: fill these in ---------------------------------------------
 const SMTP_HOST     = 'localhost';               // Plesk's own mail server; or the host shown in Mail > Mail settings
