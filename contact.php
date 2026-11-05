@@ -14,9 +14,9 @@ require __DIR__ . '/phpmailer/SMTP.php';
 // ---- Settings: fill these in ---------------------------------------------
 const SMTP_HOST     = 'localhost';               // Plesk's own mail server; or the host shown in Mail > Mail settings
 const SMTP_PORT     = 587;
-const SMTP_USER     = 'contact@yourdomain.com';  // a mailbox you create in Plesk > Mail
+const SMTP_USER     = 'ashley.jones@boring-robinson.217-194-210-16.plesk.page';  // a mailbox you create in Plesk > Mail
 const SMTP_PASS     = 'MAILBOX_PASSWORD';        // better: load from a file outside httpdocs
-const SEND_TO       = 'you@yourdomain.com';      // where enquiries should arrive
+const SEND_TO       = 'ashley.rj@icloud.com';      // where enquiries should arrive
 const THANKS_PAGE   = '/thank-you.html';
 const ERROR_PAGE    = '/contact.html?error=1';
 // --------------------------------------------------------------------------
