@@ -1,0 +1,29 @@
+<!-- Paste this into your contact page. It posts to contact.php in the same folder. -->
+<form class="contact-form" action="contact.php" method="post">
+  <label for="name">Your name</label>
+  <input id="name" name="name" type="text" required maxlength="100" autocomplete="name">
+
+  <label for="email">Your email</label>
+  <input id="email" name="email" type="email" required maxlength="150" autocomplete="email">
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required maxlength="5000"></textarea>
+
+  <!-- Honeypot: hidden from people, bots tend to fill it in -->
+  <div style="position:absolute;left:-9999px" aria-hidden="true">
+    <label for="website">Leave this empty</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button type="submit">Send message</button>
+</form>
+
+<style>
+  .contact-form { display: grid; gap: .5rem; max-width: 34rem; }
+  .contact-form label { font-weight: 600; margin-top: .5rem; }
+  .contact-form input,
+  .contact-form textarea { font: inherit; padding: .65rem .75rem; border: 1px solid #b8bec7; border-radius: 6px; width: 100%; box-sizing: border-box; }
+  .contact-form input:focus,
+  .contact-form textarea:focus { outline: 2px solid #2b6cb0; outline-offset: 1px; }
+  .contact-form button { margin-top: 1rem; padding: .75rem 1.25rem; font: inherit; font-weight: 600; cursor: pointer; justify-self: start; }
+</style>
