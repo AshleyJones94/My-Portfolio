@@ -19,7 +19,7 @@
                 <a href="/index.html" class="logo-link">
                     <img src="/Files/Logo-small.png" alt="Logo" class="logo-s">
                 </a>
-                <ul id="Links">
+                <ul id="mobileLinks">
                     <li><a href="/index.html">Home</a></li>
                     <li><a href="/about.html">About</a></li>
                     <li><a href="/skills.html">Skills</a></li>
@@ -34,14 +34,15 @@
 
         <script>
             /* Toggle between showing and hiding the navigation menu links when the user clicks on the hamburger menu / bar icon */
-                function myFunction() {
-                    var x = document.getElementById("Links");
-                    if (x.style.display === "block") {
-                        x.style.display = "none";
-                    } else {
-                        x.style.display = "block";
-                    }
+            function myFunction() {
+                var x = document.getElementById("mobileLinks");
+
+                if (x.style.display === "block") {
+                    x.style.display = "none";
+                } else {
+                    x.style.display = "block";
                 }
+            }
         </script>
 
     <!-- NAVIGATION SECTION -->
@@ -102,7 +103,6 @@
                         </div>
                     </figure>
                 </div>
-                <a type="button" class="btn btn-1 trusted-btn" href="/projects.html" target="_self">Explore All Projects →</a>
             </div>
         </section>
 

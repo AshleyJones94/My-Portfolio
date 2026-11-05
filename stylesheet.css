@@ -213,6 +213,8 @@
     /* Style the navigation menu */
 
     .mobile-container {
+        position: relative;
+        z-index: 10;
         max-width: 100%;
         margin: auto;
         background-color: rgba(0, 0, 0, 1);
@@ -227,11 +229,16 @@
     }
 
     /* Hide the links inside the navigation menu (except for logo/home) */
-    .mobile-nav-section #Links {
+    .mobile-nav-section #mobileLinks {
         display: none;
         list-style: none;
         margin: 0;
         padding: 0;
+    }
+
+    /* Show navigation links when active */
+    .mobile-nav-section #mobileLinks.active {
+        display: block;
     }
 
     /* Style navigation menu links */
@@ -254,11 +261,10 @@
         top: 0;
     }
 
-    /* Add a blue background color on mouse-over */
     .mobile-nav-section a:hover {
         color: rgba(38, 121, 255, 1);
-        border-bottom: 2px solid rgba(38, 121, 255, 1);
     }
+
 
 /* NAVIGATION BREAKPOINTS */
 
@@ -278,7 +284,7 @@
         display: flex;
         flex-direction: column;
         justify-content: center;
-        height: auto;
+        height: 100vh;
         width: 100%;
         max-width: 100%;
         padding: 0;
@@ -337,6 +343,7 @@
             font-size: 1.2rem;
         }
     }
+
 
     @media only screen and (max-width: 800px) {
         .hero-container h1 {
@@ -610,48 +617,43 @@
         flex-direction: column;
     }
 
-    @media only screen and (max-width: ___) {
+    @media only screen and (max-width: 1300px) {
         .figure-text-container h3 {
-            font-size: ;
+            font-size: 1.5rem;
         }
         .figure-text-container p {
-            font-size: ;
+            font-size: 1.2rem;
         }
     }
 
-    @media only screen and (max-width: ___) {
-        .figure-text-container h3 {
-            font-size: ;
-        }
-        .figure-text-container p {
-            font-size: ;
-        }
+    @media only screen and (max-width: 1250px) {
         .trusted-by-text-container h2 {
-            font-size: ;
-            text-underline-offset: ;
+            font-size: 2rem;
+            text-underline-offset: 0.6rem;
         }
-        .trusted-by-container p {
-            font-size: ;
+        .trusted-by-text-container p {
+            font-size: 1.2rem;
         }
-    }
-
-    @media only screen and (max-width: ___) {
         .figure-text-container h3 {
-            font-size: ;
+            font-size: 1.3rem;
         }
         .figure-text-container p {
-            font-size: ;
+            font-size: 1rem;
         }
     }
 
-
-
-
-
-    @media only screen and (max-width: ) {
+    @media only screen and (max-width: 925px) {
         .trusted-by-gallery {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem;
+        }
+    }
+
+    @media only screen and (max-width: 800px) {
+        .trusted-by-gallery {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
             gap: 1rem;
         }
     }
@@ -849,7 +851,7 @@
         display: flex;
         flex-wrap: wrap;
         margin-bottom: 2rem;
-        gap: 10px;
+        gap: 1vw;
     }
     .card {
         display: block;
@@ -866,13 +868,32 @@
         margin: 0;
     }
 
-    @media only screen and (max-width: 1000px) {
-        .learn-section-header-text h2 {
+    @media only screen and (max-width: 1300px) {
+        .learn-section-container h2 {
             font-size: 2rem;
             text-underline-offset: 0.6rem;
         }
-        .learn-section-header-text p {
+        .learn-section-container p {
             font-size: 1.2rem;
+        }
+        .learn-text-container h3 {
+            font-size: 1.5rem;
+        }
+        .learn-text-container p {
+            font-size: 1.2rem;
+        }
+        .card p {
+            font-size: 0.8rem;
+        }
+    }
+
+    @media only screen and (max-width: 1150px) {
+        .learn-section-container h2 {
+            font-size: 1.5rem;
+            text-underline-offset: 0.5rem;
+        }
+        .learn-section-container p {
+            font-size: 1.1rem;
         }
         .learn-text-container h3 {
             font-size: 1.3rem;
@@ -883,9 +904,34 @@
         .card p {
             font-size: 0.8rem;
         }
+        .card {
+            padding: 0.5rem 1rem;
+        }
     }
 
-    @media only screen and (max-width: 900px) {
+    @media only screen and (max-width: 1150px) {
+        .learn-section-container h2 {
+            font-size: 1.5rem;
+            text-underline-offset: 0.5rem;
+        }
+        .learn-section-container p {
+            font-size: 1.1rem;
+        }
+        .learn-text-container h3 {
+            font-size: 1.2;
+        }
+        .learn-text-container p {
+            font-size: 0.9rem;
+        }
+        .card p {
+            font-size: 0.8rem;
+        }
+        .card {
+            padding: 0.5rem 1rem;
+        }
+    }
+
+    @media only screen and (max-width: 950px) {
         .learn-triple-columns {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1025,7 +1071,6 @@
         width: 100%;
         max-width: 100%;
         padding: 8rem 20rem;
-        padding-top: 0rem;
         margin: 0 auto;
         box-sizing: border-box;
     }
@@ -1168,6 +1213,13 @@
         }
         .input-block label {
             font-size: 0.8rem;
+        }
+        .input-container-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            width: 100%;
+            max-width: 100%;
         }
     }
 
