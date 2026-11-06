@@ -10,8 +10,8 @@ use PHPMailer\PHPMailer\Exception;
 require __DIR__ . '/vendor/autoload.php';
 
 // ---- Settings: fill these in ---------------------------------------------
-const FROM_ADDRESS = 'contact@yourdomain.com';   // the mailbox you created in Plesk > Mail
-const SEND_TO      = 'you@yourdomain.com';       // where enquiries should arrive
+const FROM_ADDRESS = 'ashley.jones@boring-robinson.217-194-210-16.plesk.page';   // the mailbox you created in Plesk > Mail
+const SEND_TO      = 'ashley.rj@icloud.com';       // where enquiries should arrive
 
 // Pages allowed to send the form, and where visitors return to afterwards.
 // Use the exact paths of your pages.
