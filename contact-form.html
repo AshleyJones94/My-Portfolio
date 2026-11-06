@@ -1,4 +1,11 @@
 <!-- Paste this into your contact page. It posts to contact.php in the same folder. -->
+<p id="form-status" role="status"></p>
+<script>
+  const p = new URLSearchParams(location.search);
+  const s = document.getElementById('form-status');
+  if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent.';
+  if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
+</script>
 <form class="contact-form" action="contact.php" method="post">
   <label for="name">Your name</label>
   <input id="name" name="name" type="text" required maxlength="100" autocomplete="name">

@@ -15,8 +15,8 @@ const SMTP_PORT     = 587;
 const SMTP_USER     = 'ashley.jones@boring-robinson.217-194-210-16.plesk.page';  // a mailbox you create in Plesk > Mail
 const SMTP_PASS     = 'MAILBOX_PASSWORD';        // better: load from a file outside httpdocs
 const SEND_TO       = 'ashley.rj@icloud.com';      // where enquiries should arrive
-const THANKS_PAGE   = '/thank-you.html';
-const ERROR_PAGE    = '/contact.html?error=1';
+const THANKS_PAGE   = '/contact-form.html?sent=1';
+const ERROR_PAGE    = '/contact-form.html?error=1';
 // --------------------------------------------------------------------------
 
 function go(string $url): never {
@@ -48,16 +48,7 @@ if ($name === '' || mb_strlen($name) > 100
 
 $mail = new PHPMailer(true);
 try {
-    $mail->isSMTP();
-    $mail->Timeout     = 15;          // give up after 15 seconds
-    $mail->SMTPDebug   = 2;           // record the conversation with the mail server
-    $mail->Debugoutput = 'error_log'; // ...in Plesk's Logs
-    $mail->Host       = SMTP_HOST;
-    $mail->Port       = SMTP_PORT;
-    $mail->SMTPAuth   = true;
-    $mail->Username   = SMTP_USER;
-    $mail->Password   = SMTP_PASS;
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+    $mail->isMail();
     $mail->CharSet    = 'UTF-8';
 
     // Send FROM your own mailbox (so SPF/DKIM pass); visitor goes in Reply-To
