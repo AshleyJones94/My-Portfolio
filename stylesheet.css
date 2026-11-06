@@ -1145,6 +1145,30 @@
         flex-wrap: wrap;
         gap: 10px;
     }
+    .marketing-options {
+        display: flex; gap: .5rem; 
+    }
+    .marketing-options input {
+        position: absolute; opacity: 0;
+    }
+    .marketing-options span {
+        display: inline-block;
+        padding: .35rem .9rem;
+        background: #fff;
+        color: #000;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .marketing-options input:checked + span {
+        background: #1f5eff;
+        color: #fff;
+    }
+    .marketing-options input:focus-visible + span {
+        outline: 2px solid #fff;
+        outline-offset: 2px;
+    }
+
+
     .options input[
         type="radio"] {
             width: auto;

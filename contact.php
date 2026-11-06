@@ -15,10 +15,10 @@ const SEND_TO      = 'you@yourdomain.com';       // where enquiries should arriv
 
 // Pages allowed to send the form, and where visitors return to afterwards.
 // Use the exact paths of your pages.
-const ALLOWED_PAGES = ['/', '/index.html', '/contact.html'];
+const ALLOWED_PAGES = ['/', '/index.html', '/contact-me.html'];
 
 // Choices allowed in "How did you hear about me?" (must match the form's option values)
-const HEARD_OPTIONS = ['Social media', 'Search engine', 'Recommendation', 'GitHub', 'Other'];
+const HEARD_OPTIONS = ['Social media', 'Referral', 'Returning customer', 'Met in person'];
 // --------------------------------------------------------------------------
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
