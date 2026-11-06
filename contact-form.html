@@ -1,36 +1,66 @@
-<!-- Paste this into your contact page. It posts to contact.php in the same folder. -->
-<p id="form-status" role="status"></p>
-<script>
-  const p = new URLSearchParams(location.search);
-  const s = document.getElementById('form-status');
-  if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent.';
-  if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
-</script>
-<form class="contact-form" action="contact.php" method="post">
-  <label for="name">Your name</label>
-  <input id="name" name="name" type="text" required maxlength="100" autocomplete="name">
+<!--
+  Use this on BOTH pages. The only difference is the "return_to" value:
+    Home page:        value="/"
+    Contact Me page:  value="/contact.html"   (use your page's real file name)
+  Keep your existing CSS classes on these elements so the styling stays the same.
+  The section around the form needs id="contact" so visitors land back at the form.
+-->
+<section id="contact">
 
-  <label for="email">Your email</label>
-  <input id="email" name="email" type="email" required maxlength="150" autocomplete="email">
+  <p class="form-status" role="status"></p>
 
-  <label for="message">Message</label>
-  <textarea id="message" name="message" rows="6" required maxlength="5000"></textarea>
+  <form action="/contact.php" method="post">
+    <input type="hidden" name="return_to" value="/">
 
-  <!-- Honeypot: hidden from people, bots tend to fill it in -->
-  <div style="position:absolute;left:-9999px" aria-hidden="true">
-    <label for="website">Leave this empty</label>
-    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-  </div>
+    <h3>Your Details</h3>
 
-  <button type="submit">Send message</button>
-</form>
+    <label for="name">Your Name</label>
+    <input id="name" name="name" type="text" required maxlength="100" autocomplete="name">
 
-<style>
-  .contact-form { display: grid; gap: .5rem; max-width: 34rem; }
-  .contact-form label { font-weight: 600; margin-top: .5rem; }
-  .contact-form input,
-  .contact-form textarea { font: inherit; padding: .65rem .75rem; border: 1px solid #b8bec7; border-radius: 6px; width: 100%; box-sizing: border-box; }
-  .contact-form input:focus,
-  .contact-form textarea:focus { outline: 2px solid #2b6cb0; outline-offset: 1px; }
-  .contact-form button { margin-top: 1rem; padding: .75rem 1.25rem; font: inherit; font-weight: 600; cursor: pointer; justify-self: start; }
-</style>
+    <label for="email">Email Address</label>
+    <input id="email" name="email" type="email" required maxlength="150" autocomplete="email">
+
+    <label for="phone">Contact Number</label>
+    <input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel">
+
+    <h3><label for="message">Your Message</label></h3>
+    <textarea id="message" name="message" rows="6" required maxlength="5000"></textarea>
+
+    <h3><label for="heard_about">How did you hear about me?</label></h3>
+    <select id="heard_about" name="heard_about">
+      <option value="">Please choose</option>
+      <option>Social media</option>
+      <option>Search engine</option>
+      <option>Recommendation</option>
+      <option>GitHub</option>
+      <option>Other</option>
+    </select>
+
+    <fieldset class="marketing">
+      <legend>Marketing Preferences</legend>
+      <p>Would you like to receive free content, news and insights, and exclusive promotions?
+         You can opt out at any time.</p>
+      <label><input type="radio" name="marketing" value="yes"> Yes</label>
+      <label><input type="radio" name="marketing" value="no" checked> No</label>
+    </fieldset>
+
+    <!-- Honeypot: hidden from people, bots tend to fill it in -->
+    <div style="position:absolute;left:-9999px" aria-hidden="true">
+      <label for="website">Leave this empty</label>
+      <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+
+    <p>By clicking ‘Submit’, you have read and understood our privacy policy and terms and conditions.</p>
+    <button type="submit">Submit</button>
+  </form>
+
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var s = document.querySelector('#contact .form-status');
+      if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent. I’ll be in touch soon.';
+      if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
+    })();
+  </script>
+
+</section>
