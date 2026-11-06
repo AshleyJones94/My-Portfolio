@@ -65,11 +65,14 @@
         </header>
 
     <!-- CONTACT ME SECTION -->
-        <section class="contactme-section">
+        <section id="contact" class="contactme-section">
             <div class="contactme-container">
                 <div class="contactme-header-text-container">
                     <h2 class="color-1">Have an opportunity in mind?<br>Get In Touch</h2>
                 </div>
+
+                <p class="form-status" role="status"></p>
+
                 <form action="form-handler.php" method="post">
 
                     <div class="input-block">
@@ -179,6 +182,16 @@
                     </div>
                 </div>
             </footer>
+
+            <script>
+            (function () {
+                var p = new URLSearchParams(location.search);
+                var s = document.querySelector('#contact .form-status');
+                if (!s) return;
+                if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent. I’ll be in touch soon.';
+                if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
+            })();
+            </script>
 
     </body>
 </html>
