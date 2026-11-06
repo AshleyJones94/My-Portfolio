@@ -49,6 +49,9 @@ if ($name === '' || mb_strlen($name) > 100
 $mail = new PHPMailer(true);
 try {
     $mail->isSMTP();
+    $mail->Timeout     = 15;          // give up after 15 seconds
+    $mail->SMTPDebug   = 2;           // record the conversation with the mail server
+    $mail->Debugoutput = 'error_log'; // ...in Plesk's Logs
     $mail->Host       = SMTP_HOST;
     $mail->Port       = SMTP_PORT;
     $mail->SMTPAuth   = true;
