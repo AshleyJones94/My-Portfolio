@@ -1201,8 +1201,8 @@
         display: block !important;
         visibility: visible !important;
         opacity: 1 !important;
-        color: #fff !important;
-        background-color: #1f5eff !important;
+        color: rgba(255, 255, 255, 1) !important;
+        background-color: rgba(38, 121, 255, 1) !important;
         font-size: 1rem;
         text-align: center;
     }
