@@ -1,5 +1,6 @@
 <?php
 // contact.php — handles the contact form on the home page and the Contact Me page.
+// Saves each submission to the database, then emails it to you.
 // PHPMailer is installed through Plesk's PHP Composer.
 
 declare(strict_types=1);
@@ -9,12 +10,14 @@ use PHPMailer\PHPMailer\Exception;
 
 require __DIR__ . '/vendor/autoload.php';
 
-// ---- Settings: fill these in ---------------------------------------------
+// ---- Settings ------------------------------------------------------------
 const FROM_ADDRESS = 'ashley.jones@boring-robinson.217-194-210-16.plesk.page';   // the mailbox you created in Plesk > Mail
 const SEND_TO      = 'ashley.rj@icloud.com';       // where enquiries should arrive
 
+// Database login details live outside the website folder (see db-config.php)
+const DB_CONFIG = __DIR__ . '/../db-config.php';
+
 // Pages allowed to send the form, and where visitors return to afterwards.
-// Use the exact paths of your pages.
 const ALLOWED_PAGES = ['/', '/index.html', '/contact-me.html'];
 
 // Choices allowed in "How did you hear about me?" (must match the form's option values)
@@ -47,7 +50,7 @@ $email     = trim((string)($_POST['email'] ?? ''));
 $phone     = trim((string)($_POST['phone'] ?? ''));
 $message   = trim((string)($_POST['message'] ?? ''));
 $heard     = trim((string)($_POST['heard_about'] ?? ''));
-$marketing = ($_POST['marketing'] ?? 'no') === 'yes' ? 'Yes' : 'No';
+$marketing = ($_POST['marketing'] ?? 'no') === 'yes';
 
 $valid =
     $name !== '' && mb_strlen($name) <= 100
@@ -61,15 +64,50 @@ if (!$valid) {
     finish($page, 'error');
 }
 
+// ---- 1. Save to the database ----------------------------------------------
+$pdo = null;
+$submissionId = null;
+try {
+    $db  = require DB_CONFIG;
+    $pdo = new PDO(
+        "mysql:host={$db['host']};dbname={$db['name']};charset=utf8mb4",
+        $db['user'],
+        $db['pass'],
+        [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+    );
+    // Prepared statement: the visitor's input is never mixed into the SQL itself
+    $stmt = $pdo->prepare(
+        'INSERT INTO contact_submissions
+            (name, email, phone, message, heard_about, marketing_opt_in, source_page)
+         VALUES (?, ?, ?, ?, ?, ?, ?)'
+    );
+    $stmt->execute([
+        $name,
+        $email,
+        $phone !== '' ? $phone : null,
+        $message,
+        $heard !== '' ? $heard : null,
+        $marketing ? 1 : 0,
+        $page,
+    ]);
+    $submissionId = (int)$pdo->lastInsertId();
+} catch (Throwable $e) {
+    // Don't stop here: the email can still go out even if saving failed
+    error_log('Contact form database error: ' . $e->getMessage());
+}
+
+// ---- 2. Email it to you ---------------------------------------------------
 $body = "Name: $name\n"
       . "Email: $email\n"
       . "Phone: " . ($phone !== '' ? $phone : 'not given') . "\n"
       . "Heard about me via: " . ($heard !== '' ? $heard : 'not given') . "\n"
-      . "Marketing emails: $marketing\n"
-      . "Sent from page: $page\n\n"
-      . "Message:\n$message\n";
+      . "Marketing emails: " . ($marketing ? 'Yes' : 'No') . "\n"
+      . "Sent from page: $page\n"
+      . ($submissionId ? "Database ID: $submissionId\n" : "Not saved to database (see Logs)\n")
+      . "\nMessage:\n$message\n";
 
 $mail = new PHPMailer(true);
+$emailSent = false;
 try {
     $mail->isMail();
     $mail->CharSet = 'UTF-8';
@@ -79,8 +117,20 @@ try {
     $mail->Subject = 'New enquiry from ' . $name;
     $mail->Body    = $body;
     $mail->send();
-    finish($page, 'sent');
+    $emailSent = true;
 } catch (Exception $e) {
     error_log('Contact form error: ' . $mail->ErrorInfo);  // shows in Plesk > Logs
-    finish($page, 'error');
 }
+
+// Record whether the email went out
+if ($pdo && $submissionId && $emailSent) {
+    try {
+        $pdo->prepare('UPDATE contact_submissions SET email_sent = 1 WHERE id = ?')
+            ->execute([$submissionId]);
+    } catch (Throwable $e) {
+        error_log('Contact form database error: ' . $e->getMessage());
+    }
+}
+
+// Success if the message was kept somewhere: saved, emailed, or both
+finish($page, ($submissionId || $emailSent) ? 'sent' : 'error');
