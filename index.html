@@ -470,13 +470,24 @@
             </footer>
 
             <script>
-            (function () {
-                var p = new URLSearchParams(location.search);
-                var s = document.querySelector('#contact .form-status');
-                if (!s) return;
-                if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent. I’ll be in touch soon.';
-                if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
-            })();
+                (function () {
+                    var p = new URLSearchParams(location.search);
+                    var s = document.querySelector('#contact .form-status');
+                    if (!s) return;
+
+                    if (p.has('sent'))  s.textContent = 'Thanks, your message has been sent. I’ll be in touch soon.';
+                    if (p.has('error')) s.textContent = 'Your message couldn’t be sent. Please check the form and try again.';
+                    if (!s.textContent) return;
+
+                    s.style.display = 'block';
+                    s.style.backgroundColor = 'rgba(38, 121, 255, 1)';   // your site's blue
+                    s.style.color = '#fff';
+                    s.style.padding = '0.9rem 1.1rem';
+                    s.style.borderRadius = '5px';
+                    s.style.marginBottom = '1.5rem';
+                    s.style.fontSize = '1rem';
+                    s.style.textAlign = 'center';
+                })();
             </script>
 
     </body>
