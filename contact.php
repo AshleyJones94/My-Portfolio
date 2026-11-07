@@ -91,6 +91,15 @@ try {
         $page,
     ]);
     $submissionId = (int)$pdo->lastInsertId();
+
+    // Ticked "Yes" to marketing? Add them to the newsletter list too.
+    if ($marketing) {
+        $pdo->prepare(
+            'INSERT INTO newsletter_subscribers (email, name, source, unsubscribe_token)
+             VALUES (?, ?, ?, ?)
+             ON DUPLICATE KEY UPDATE unsubscribed_at = NULL, name = COALESCE(name, VALUES(name))'
+        )->execute([mb_strtolower($email), $name, 'Contact form', bin2hex(random_bytes(16))]);
+    }
 } catch (Throwable $e) {
     // Don't stop here: the email can still go out even if saving failed
     error_log('Contact form database error: ' . $e->getMessage());
