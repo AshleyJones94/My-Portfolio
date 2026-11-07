@@ -1208,12 +1208,13 @@
         display: block !important;
         visibility: visible !important;
         opacity: 1 !important;
-        color: #fff !important;
+        color: #fff;
         background-color: #1f5eff;
         font-size: 1rem;
         text-align: center;
     }
-#contact .form-status:empty { display: none !important; }
+    #contact .form-status:empty { display: none !important; }
+
     @media only screen and (max-width: 1275px) {
         .contactme-container {
             padding: 8rem 10rem;
