@@ -1167,8 +1167,6 @@
         outline: 2px solid #fff;
         outline-offset: 2px;
     }
-
-
     .options input[
         type="radio"] {
             width: auto;
@@ -1197,7 +1195,15 @@
         transition: background-color 0.3s ease;
         color: rgba(0, 0, 0, 1);
     }
-
+    .form-status:empty { display: none; }
+    .form-status {
+        margin: 1rem 0;
+        padding: .9rem 1.1rem;
+        border-left: 4px solid #1f5eff;
+        background: rgba(31, 94, 255, .15);
+        border-radius: 4px;
+        font-weight: 600;
+    }
     @media only screen and (max-width: 1275px) {
         .contactme-container {
             padding: 8rem 10rem;
